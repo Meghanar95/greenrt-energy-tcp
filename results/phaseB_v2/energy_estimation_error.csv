@@ -1,0 +1,6 @@
+project,fitted,slope,intercept,R2,LOO_MAE_log10,LOO_median_factor,executions_measured_pct
+jOOQ,26,1.51,-1.73,0.63,0.58,3.0,81.8
+jade4j,33,0.61,-2.32,0.34,0.51,3.0,76.9
+wicket-bootstrap,19,1.26,-0.26,0.55,0.64,3.5,36.9
+jsprit,76,1.13,-0.0,0.87,0.3,1.7,84.5
+jcabi-github,130,1.7,-3.34,0.58,0.51,2.4,64.0
