@@ -1,0 +1,6 @@
+GreedyE-W GreedyE-GS det@10 A12 0.72 seeds better 10 /10 means 0.616 0.285
+GreedyE-W GreedyE-GS APFDc_E A12 0.74 seeds better 10 /10 means 0.868 0.744
+GreedyE-W GreedyE-GS E_first A12 0.75 seeds better 10 /10 means 23.468 58.160
+Cheapest-W Cheapest-GS det@10 A12 0.65 seeds better 10 /10 means 0.632 0.408
+Cheapest-W Cheapest-GS APFDc_E A12 0.69 seeds better 10 /10 means 0.876 0.766
+Cheapest-W Cheapest-GS E_first A12 0.68 seeds better 10 /10 means 20.972 49.617
