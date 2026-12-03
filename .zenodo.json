@@ -1,0 +1,24 @@
+{
+  "title": "Replication package for: An Empirical Study of Energy-Aware Regression Test Prioritization in Continuous Integration Using Per-Test Energy and Change–History Signals for Energy-Efficient Fault Detection",
+  "upload_type": "software",
+  "description": "Measurement scripts, raw energy measurements, PIT kill matrix, CI simulator, RTPTorrent replay, result tables and figure scripts that reproduce every table and figure of the paper.",
+  "creators": [
+    {
+      "name": "R, Meghana",
+      "affiliation": "Nitte Meenakshi Institute of Technology, Bengaluru, India"
+    },
+    {
+      "name": "Pareek, Piyush Kumar",
+      "affiliation": "Nitte Meenakshi Institute of Technology, Bengaluru, India",
+      "orcid": "0000-0003-2287-0122"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "regression testing",
+    "test case prioritization",
+    "energy consumption",
+    "green software engineering",
+    "continuous integration"
+  ]
+}
