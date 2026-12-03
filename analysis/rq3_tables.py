@@ -1,5 +1,5 @@
 import pandas as pd, numpy as np
-d=pd.read_csv('results/phaseB_v2/phaseB_v2_all.csv')
+d=pd.read_csv('results/phaseB_v2/phaseB_v2_all.csv.gz')
 M=['Change+History-per-J','GreenRT-lam1.0','GreenRT-lam0.5','Change-link-per-J','Change-link','History','Cheapest-first','GreenRT-lam0.0','GreedyE','Shortest-first','Random','GreedyR','Original']
 rng=np.random.default_rng(1)
 for v in ['imputed','measured_only']:

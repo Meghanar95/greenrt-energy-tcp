@@ -3,7 +3,7 @@ Left: Maven simulation, realistic condition (mean over all scored builds of 10 r
 Right: RTPTorrent, macro-average over five projects (estimated energies)."""
 import pandas as pd, matplotlib.pyplot as plt
 BLUE, GREY = "#2060b0", "#8a8a8a"
-a = pd.read_csv("results/phaseA3/phaseA3_all.csv"); a = a[a.cond == "realistic"]
+a = pd.read_csv("results/phaseA3/phaseA3_all.csv.gz"); a = a[a.cond == "realistic"]
 sim = a.groupby("method")[["APFD", "APFDc_E"]].mean()
 sim.loc["GreenRT-lam1.0"] = sim.loc["GreenRT"]
 d = pd.read_csv("results/phaseB_v3/phaseB_v3_all.csv.gz"); d = d[d.variant == "imputed"]
