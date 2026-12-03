@@ -1,0 +1,11 @@
+<settings>
+  <!-- Old (2013-2017) poms point at http:// repositories, which Maven >= 3.8.1 blocks.
+       Route every repository through Maven Central over https. -->
+  <mirrors>
+    <mirror>
+      <id>central-https</id>
+      <mirrorOf>*</mirrorOf>
+      <url>https://repo.maven.apache.org/maven2</url>
+    </mirror>
+  </mirrors>
+</settings>
