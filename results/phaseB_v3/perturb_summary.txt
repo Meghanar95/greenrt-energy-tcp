@@ -1,0 +1,20 @@
+                      base_APFDE  pert_mean  ...  base_det10  pert_det10
+method                                       ...                        
+Change+History-per-J       0.821      0.852  ...      52.487      58.465
+GreenRT-lam1.0             0.808      0.837  ...      52.238      56.109
+GreenRT-lam0.5             0.806      0.834  ...      51.989      55.358
+Change-link-per-J          0.799      0.835  ...      48.487      55.638
+Change-link                0.784      0.816  ...      44.350      51.718
+History                    0.767      0.792  ...      44.052      48.620
+Cheapest-first             0.735      0.780  ...      40.611      46.699
+GreenRT-lam0.0             0.725      0.745  ...      40.120      44.823
+GreedyE                    0.704      0.754  ...      30.252      36.870
+Shortest-first             0.664      0.679  ...      34.889      37.899
+Random                     0.511      0.512  ...       8.763      11.658
+GreedyR                    0.497      0.503  ...       9.461      12.977
+Original                   0.422      0.408  ...       6.567      12.135
+
+[13 rows x 6 columns]
+seed 1 kendall tau vs base 0.949 top2 ['Change+History-per-J', 'Change-link-per-J']
+seed 2 kendall tau vs base 1.0 top2 ['Change+History-per-J', 'GreenRT-lam1.0']
+seed 3 kendall tau vs base 0.897 top2 ['Change+History-per-J', 'GreenRT-lam1.0']

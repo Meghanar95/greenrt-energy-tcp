@@ -1,0 +1,17 @@
+                    project  kept  builds  median_position  median_tests  median_failing    CH   GRT  GreedyE  Cheap
+                  jOOQ@jOOQ False     315            0.488          36.0             1.0 0.763 0.739    0.515  0.521
+                  jOOQ@jOOQ  True      68            0.756          24.0             1.0 0.973 0.967    0.915  0.953
+         jcabi@jcabi-github False     321            0.533         158.0             1.0 0.745 0.745    0.619  0.739
+         jcabi@jcabi-github  True      58            0.199         149.0             1.0 0.715 0.730    0.615  0.624
+              jsprit@jsprit False      25            0.324          79.0             1.0 0.951 0.886    0.866  0.881
+              jsprit@jsprit  True      12            0.716          90.0             3.0 0.983 0.985    0.976  0.978
+l0rdn1kk0n@wicket-bootstrap False      12            0.243          41.5             1.0 0.652 0.442    0.444  0.450
+l0rdn1kk0n@wicket-bootstrap  True     194            0.502          41.0            29.0 0.792 0.782    0.760  0.774
+             neuland@jade4j False      25            0.812          43.0             1.0 0.818 0.860    0.507  0.528
+             neuland@jade4j  True      44            0.326          42.0            23.0 0.821 0.828    0.769  0.781
+       median_position  median_tests  median_failing  ...    GRT  GreedyE  Cheap
+kept                                                  ...                       
+False             0.48          71.5             1.0  ...  0.734    0.590  0.624
+True              0.50          69.2            11.4  ...  0.858    0.807  0.822
+
+[2 rows x 7 columns]

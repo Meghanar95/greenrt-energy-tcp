@@ -1,0 +1,110 @@
+
+=== imputed: macro-average (per-project range in braces)
+Change+History-per-J   APFD-E 0.821 iid[0.808,0.832] blk10[0.800,0.835] range{0.741-0.961} | Det10 52.5 iid[48.9,55.8] blk10[43.3,57.4] | Ef 19.3 | APFD 0.642
+GreenRT-lam1.0         APFD-E 0.808 iid[0.795,0.821] blk10[0.779,0.827] range{0.743-0.918} | Det10 52.2 iid[48.6,55.6] blk10[43.2,57.2] | Ef 20.5 | APFD 0.561
+GreenRT-lam0.5         APFD-E 0.806 iid[0.792,0.820] blk10[0.774,0.826] range{0.742-0.907} | Det10 52.0 iid[48.5,55.4] blk10[42.7,57.5] | Ef 20.6 | APFD 0.668
+Change-link-per-J      APFD-E 0.799 iid[0.786,0.811] blk10[0.776,0.814] range{0.733-0.960} | Det10 48.5 iid[44.9,51.8] blk10[39.2,53.1] | Ef 21.2 | APFD 0.530
+Change-link            APFD-E 0.784 iid[0.770,0.798] blk10[0.759,0.798] range{0.733-0.952} | Det10 44.3 iid[40.7,48.0] blk10[34.8,48.7] | Ef 22.4 | APFD 0.649
+History                APFD-E 0.767 iid[0.749,0.786] blk10[0.732,0.797] range{0.672-0.908} | Det10 44.1 iid[40.3,47.9] blk10[33.2,51.2] | Ef 22.8 | APFD 0.793
+Cheapest-first         APFD-E 0.735 iid[0.720,0.749] blk10[0.700,0.761] range{0.597-0.912} | Det10 40.6 iid[37.5,43.6] blk10[31.2,45.8] | Ef 27.0 | APFD 0.320
+GreenRT-lam0.0         APFD-E 0.725 iid[0.707,0.743] blk10[0.681,0.751] range{0.559-0.840} | Det10 40.1 iid[36.3,43.9] blk10[29.8,46.0] | Ef 23.1 | APFD 0.748
+GreedyE                APFD-E 0.704 iid[0.689,0.717] blk10[0.671,0.730] range{0.586-0.902} | Det10 30.3 iid[27.0,33.5] blk10[22.4,35.4] | Ef 30.1 | APFD 0.305
+Shortest-first         APFD-E 0.664 iid[0.636,0.691] blk10[0.587,0.714] range{0.589-0.784} | Det10 34.9 iid[31.8,37.8] blk10[25.8,40.1] | Ef 31.8 | APFD 0.346
+Random                 APFD-E 0.511 iid[0.491,0.530] blk10[0.490,0.524] range{0.470-0.615} | Det10 8.8 iid[6.9,10.9] blk10[6.2,9.6] | Ef 39.4 | APFD 0.503
+GreedyR                APFD-E 0.497 iid[0.476,0.520] blk10[0.477,0.516] range{0.357-0.657} | Det10 9.5 iid[7.1,12.1] blk10[6.8,10.7] | Ef 41.2 | APFD 0.495
+Original               APFD-E 0.422 iid[0.399,0.445] blk10[0.404,0.467] range{0.324-0.526} | Det10 6.6 iid[5.7,7.5] blk10[5.4,8.0] | Ef 51.7 | APFD 0.362
+block 5: CH [0.805,0.836] GRT [0.785,0.828] GreedyE [0.679,0.729]
+block 25: CH [0.795,0.836] GRT [0.776,0.822] GreedyE [0.668,0.729]
+per-project APFD-E
+project               jOOQ@jOOQ  ...  neuland@jade4j
+method                           ...                
+Change+History-per-J      0.801  ...           0.820
+GreenRT-lam1.0            0.779  ...           0.840
+Change-link-per-J         0.738  ...           0.793
+Cheapest-first            0.597  ...           0.690
+GreedyE                   0.586  ...           0.674
+Random                    0.491  ...           0.470
+
+[6 rows x 5 columns]
+per-project Det10
+project               jOOQ@jOOQ  ...  neuland@jade4j
+method                           ...                
+Change+History-per-J       47.1  ...            50.6
+GreenRT-lam1.0             47.2  ...            52.5
+Cheapest-first             18.5  ...            26.7
+GreedyE                    16.1  ...            23.2
+
+[4 rows x 5 columns]
+jOOQ@jOOQ                    n= 383 A12 CH>GRT 0.55  GRT>GreedyE 0.70  GRT>Cheap 0.68
+jcabi@jcabi-github           n= 379 A12 CH>GRT 0.51  GRT>GreedyE 0.64  GRT>Cheap 0.58
+jsprit@jsprit                n=  37 A12 CH>GRT 0.57  GRT>GreedyE 0.66  GRT>Cheap 0.64
+l0rdn1kk0n@wicket-bootstrap  n= 206 A12 CH>GRT 0.78  GRT>GreedyE 0.79  GRT>Cheap 0.73
+neuland@jade4j               n=  69 A12 CH>GRT 0.41  GRT>GreedyE 0.88  GRT>Cheap 0.87
+  jOOQ@jOOQ                    CH-GRT mean diff +0.021 blk10 CI [+0.006,+0.040]
+  jcabi@jcabi-github           CH-GRT mean diff -0.002 blk10 CI [-0.018,+0.015]
+  jsprit@jsprit                CH-GRT mean diff +0.044 blk10 CI [+0.002,+0.123]
+  l0rdn1kk0n@wicket-bootstrap  CH-GRT mean diff +0.022 blk10 CI [+0.001,+0.039]
+  neuland@jade4j               CH-GRT mean diff -0.020 blk10 CI [-0.054,+0.002]
+lambda curve (macro):
+method   GreenRT-lam0.0  GreenRT-lam0.1  ...  GreenRT-lam0.9  GreenRT-lam1.0
+APFDc_E           0.725           0.785  ...           0.809           0.808
+APFD              0.748           0.733  ...           0.582           0.561
+
+[2 rows x 11 columns]
+best lambda per project (APFD-E): {'jOOQ@jOOQ': 'GreenRT-lam0.4', 'jcabi@jcabi-github': 'GreenRT-lam0.9', 'jsprit@jsprit': 'GreenRT-lam0.9', 'l0rdn1kk0n@wicket-bootstrap': 'GreenRT-lam1.0', 'neuland@jade4j': 'GreenRT-lam1.0'}
+APFD-E at lam0.3/0.5 relative to max per project: {'GreenRT-lam0.3': {'jOOQ@jOOQ': 1.0, 'jcabi@jcabi-github': 0.994, 'jsprit@jsprit': 0.95, 'l0rdn1kk0n@wicket-bootstrap': 0.982, 'neuland@jade4j': 0.987}, 'GreenRT-lam0.5': {'jOOQ@jOOQ': 0.999, 'jcabi@jcabi-github': 0.997, 'jsprit@jsprit': 0.988, 'l0rdn1kk0n@wicket-bootstrap': 0.992, 'neuland@jade4j': 0.995}}
+
+=== measured_only: macro-average (per-project range in braces)
+Change+History-per-J   APFD-E 0.849 iid[0.835,0.862] blk10[0.832,0.879] range{0.728-0.985} | Det10 59.2 iid[56.6,61.9] blk10[56.4,64.1] | Ef 6.3 | APFD 0.682
+GreenRT-lam1.0         APFD-E 0.843 iid[0.829,0.857] blk10[0.834,0.870] range{0.711-0.983} | Det10 59.4 iid[56.9,61.8] blk10[56.9,64.2] | Ef 6.7 | APFD 0.576
+GreenRT-lam0.5         APFD-E 0.838 iid[0.820,0.855] blk10[0.830,0.864] range{0.715-0.975} | Det10 57.1 iid[53.0,60.6] blk10[54.8,61.5] | Ef 7.1 | APFD 0.654
+Change-link-per-J      APFD-E 0.835 iid[0.822,0.848] blk10[0.822,0.866] range{0.706-0.985} | Det10 56.6 iid[54.3,59.3] blk10[54.0,62.4] | Ef 7.1 | APFD 0.597
+Change-link            APFD-E 0.824 iid[0.809,0.840] blk10[0.810,0.858] range{0.707-0.985} | Det10 55.6 iid[53.1,58.3] blk10[52.9,61.3] | Ef 8.5 | APFD 0.633
+History                APFD-E 0.795 iid[0.771,0.817] blk10[0.769,0.826] range{0.678-0.974} | Det10 57.2 iid[53.9,60.4] blk10[53.6,62.0] | Ef 10.4 | APFD 0.765
+Cheapest-first         APFD-E 0.811 iid[0.797,0.826] blk10[0.796,0.843] range{0.644-0.969} | Det10 54.8 iid[52.5,57.2] blk10[51.7,60.1] | Ef 8.3 | APFD 0.336
+GreenRT-lam0.0         APFD-E 0.765 iid[0.742,0.788] blk10[0.742,0.797] range{0.584-0.956} | Det10 49.6 iid[45.0,53.3] blk10[45.4,54.4] | Ef 11.9 | APFD 0.739
+GreedyE                APFD-E 0.795 iid[0.778,0.812] blk10[0.777,0.824] range{0.644-0.960} | Det10 52.0 iid[49.3,54.7] blk10[48.6,57.2] | Ef 10.7 | APFD 0.357
+Shortest-first         APFD-E 0.779 iid[0.765,0.793] blk10[0.766,0.815] range{0.643-0.961} | Det10 35.5 iid[32.8,38.6] blk10[31.7,42.4] | Ef 12.0 | APFD 0.386
+Random                 APFD-E 0.492 iid[0.457,0.527] blk10[0.473,0.519] range{0.439-0.514} | Det10 16.6 iid[12.7,21.0] blk10[13.2,18.8] | Ef 29.9 | APFD 0.510
+GreedyR                APFD-E 0.503 iid[0.467,0.541] blk10[0.482,0.529] range{0.475-0.533} | Det10 15.5 iid[11.2,20.7] blk10[14.4,20.1] | Ef 29.0 | APFD 0.500
+Original               APFD-E 0.399 iid[0.367,0.431] blk10[0.362,0.421] range{0.219-0.519} | Det10 9.3 iid[6.7,11.9] blk10[6.4,11.3] | Ef 44.8 | APFD 0.347
+block 5: CH [0.828,0.874] GRT [0.826,0.865] GreedyE [0.770,0.817]
+block 25: CH [0.841,0.878] GRT [0.841,0.868] GreedyE [0.788,0.822]
+per-project APFD-E
+project               jOOQ@jOOQ  ...  neuland@jade4j
+method                           ...                
+Change+History-per-J      0.980  ...           0.817
+GreenRT-lam1.0            0.975  ...           0.829
+Change-link-per-J         0.976  ...           0.801
+Cheapest-first            0.969  ...           0.793
+GreedyE                   0.919  ...           0.789
+Random                    0.439  ...           0.514
+
+[6 rows x 5 columns]
+per-project Det10
+project               jOOQ@jOOQ  ...  neuland@jade4j
+method                           ...                
+Change+History-per-J       97.8  ...            44.2
+GreenRT-lam1.0             97.8  ...            47.4
+Cheapest-first             97.8  ...            36.4
+GreedyE                    90.4  ...            35.1
+
+[4 rows x 5 columns]
+jOOQ@jOOQ                    n=  68 A12 CH>GRT 0.55  GRT>GreedyE 0.66  GRT>Cheap 0.59
+jcabi@jcabi-github           n=  58 A12 CH>GRT 0.54  GRT>GreedyE 0.59  GRT>Cheap 0.59
+jsprit@jsprit                n=  12 A12 CH>GRT 0.50  GRT>GreedyE 0.73  GRT>Cheap 0.72
+l0rdn1kk0n@wicket-bootstrap  n= 194 A12 CH>GRT 0.58  GRT>GreedyE 0.92  GRT>Cheap 0.90
+neuland@jade4j               n=  44 A12 CH>GRT 0.41  GRT>GreedyE 0.83  GRT>Cheap 0.82
+  jOOQ@jOOQ                    CH-GRT mean diff +0.005 blk10 CI [+0.000,+0.011]
+  jcabi@jcabi-github           CH-GRT mean diff +0.022 blk10 CI [-0.070,+0.109]
+  jsprit@jsprit                CH-GRT mean diff +0.002 blk10 CI [+0.002,+0.002]
+  l0rdn1kk0n@wicket-bootstrap  CH-GRT mean diff +0.010 blk10 CI [+0.006,+0.015]
+  neuland@jade4j               CH-GRT mean diff -0.012 blk10 CI [-0.013,+0.002]
+lambda curve (macro):
+method   GreenRT-lam0.0  GreenRT-lam0.1  ...  GreenRT-lam0.9  GreenRT-lam1.0
+APFDc_E           0.765           0.824  ...           0.844           0.843
+APFD              0.739           0.696  ...           0.588           0.576
+
+[2 rows x 11 columns]
+best lambda per project (APFD-E): {'jOOQ@jOOQ': 'GreenRT-lam0.8', 'jcabi@jcabi-github': 'GreenRT-lam0.5', 'jsprit@jsprit': 'GreenRT-lam0.8', 'l0rdn1kk0n@wicket-bootstrap': 'GreenRT-lam1.0', 'neuland@jade4j': 'GreenRT-lam1.0'}
+APFD-E at lam0.3/0.5 relative to max per project: {'GreenRT-lam0.3': {'jOOQ@jOOQ': 1.0, 'jcabi@jcabi-github': 0.989, 'jsprit@jsprit': 0.972, 'l0rdn1kk0n@wicket-bootstrap': 0.988, 'neuland@jade4j': 0.992}, 'GreenRT-lam0.5': {'jOOQ@jOOQ': 0.999, 'jcabi@jcabi-github': 1.0, 'jsprit@jsprit': 0.972, 'l0rdn1kk0n@wicket-bootstrap': 0.996, 'neuland@jade4j': 0.994}}

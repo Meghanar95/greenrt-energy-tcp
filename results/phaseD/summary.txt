@@ -1,0 +1,60 @@
+builds 2094
+                                         APFDc_E  det@10  det@25  E_first_pct
+scored_on method                                                             
+cold      AddCov-per-J (cold-aware E)      0.899   0.843   0.889        5.401
+          AddCov-per-J (warm E)            0.880   0.807   0.853        6.450
+          Cheapest-first (cold-aware E)    0.498   0.257   0.349       36.707
+          Cheapest-first (warm E)          0.437   0.097   0.131       45.562
+          GreedyE (cold-aware E)           0.521   0.225   0.361       34.323
+          GreedyE (warm E)                 0.509   0.083   0.270       37.062
+          GreenRT (cold-aware E)           0.927   0.791   0.945        4.402
+          GreenRT (warm E)                 0.634   0.323   0.430       25.997
+          GreenRT lam0.5 (warm E)          0.757   0.414   0.572       16.104
+          Random                           0.595   0.173   0.379       28.808
+warm      AddCov-per-J (cold-aware E)      0.932   0.821   0.906        3.718
+          AddCov-per-J (warm E)            0.942   0.841   0.928        3.059
+          Cheapest-first (cold-aware E)    0.808   0.408   0.698       12.818
+          Cheapest-first (warm E)          0.876   0.632   0.740        6.508
+          GreedyE (cold-aware E)           0.800   0.298   0.695       13.796
+          GreedyE (warm E)                 0.866   0.601   0.738        7.535
+          GreenRT (cold-aware E)           0.936   0.814   0.925        3.418
+          GreenRT (warm E)                 0.953   0.853   0.938        2.373
+          GreenRT lam0.5 (warm E)          0.957   0.851   0.953        2.200
+          Random                           0.594   0.216   0.386       29.141
+rank corr methods warm vs cold scoring 0.5515151515151515
+cond
+rand0.5    1058
+rand1.0    1046
+Name: build, dtype: int64
+                           APFDc_E  det@10  E_first
+cond    method                                     
+rand0.5 AddCov-per-J         0.895   0.687   19.970
+        Change-coverage      0.893   0.683   20.756
+        Cheapest-first       0.879   0.626   20.999
+        GreedyE              0.871   0.601   23.805
+        GreenRT              0.932   0.803   11.616
+        GreenRT+R            0.906   0.773   15.371
+        GreenRT-noContext    0.923   0.771   13.341
+        GreenRT-noHistory    0.929   0.789   11.897
+        History              0.681   0.345   71.210
+rand1.0 AddCov-per-J         0.830   0.530   36.531
+        Change-coverage      0.829   0.525   37.107
+        Cheapest-first       0.871   0.619   24.002
+        GreedyE              0.866   0.609   25.937
+        GreenRT              0.911   0.750   15.839
+        GreenRT+R            0.879   0.696   21.049
+        GreenRT-noContext    0.914   0.745   15.306
+        GreenRT-noHistory    0.903   0.705   17.442
+        History              0.649   0.350   77.246
+rand0.5 GreenRT - GreenRT-noHistory {'APFDc_E': 0.003, 'det@10': 0.014, 'E_first': -0.285} runs GreenRT better det10: 4 /5
+rand0.5 GreenRT - GreenRT-noContext {'APFDc_E': 0.009, 'det@10': 0.031, 'E_first': -1.733} runs GreenRT better det10: 4 /5
+rand0.5 GreenRT - AddCov-per-J {'APFDc_E': 0.037, 'det@10': 0.115, 'E_first': -8.321} runs GreenRT better det10: 5 /5
+   A12 det10 GreenRT vs GreenRT-noHistory 0.512  E_first 0.503
+   A12 det10 GreenRT vs GreenRT-noContext 0.523  E_first 0.521
+   A12 det10 GreenRT vs AddCov-per-J 0.578  E_first 0.616
+rand1.0 GreenRT - GreenRT-noHistory {'APFDc_E': 0.008, 'det@10': 0.044, 'E_first': -1.597} runs GreenRT better det10: 5 /5
+rand1.0 GreenRT - GreenRT-noContext {'APFDc_E': -0.002, 'det@10': 0.004, 'E_first': 0.53} runs GreenRT better det10: 3 /5
+rand1.0 GreenRT - AddCov-per-J {'APFDc_E': 0.081, 'det@10': 0.221, 'E_first': -20.732} runs GreenRT better det10: 5 /5
+   A12 det10 GreenRT vs GreenRT-noHistory 0.531  E_first 0.499
+   A12 det10 GreenRT vs GreenRT-noContext 0.504  E_first 0.504
+   A12 det10 GreenRT vs AddCov-per-J 0.642  E_first 0.74
